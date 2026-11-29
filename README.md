@@ -1,5 +1,6 @@
 <div align="center">
-  <img width="100%" src="assets/header.svg" alt="Guilherme Tomboly Borges — Software & Robotics Developer, Sharks 9199" />
+  <h1>🦈 Guilherme Tomboly Borges</h1>
+  <p><b>Software &amp; Robotics Developer | FRC Sharks #9199</b></p>
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+%26+Robotics+Developer;FRC+Programmer+%40+Sharks+%239199;FLL+Programming+%26+Robot+Mentor;Python+%7C+Java+%7C+Full-Stack;Build.+Test.+Debug.+Repeat." alt="Áreas de atuação" />
 
@@ -9,16 +10,12 @@
   <a href="https://github.com/G-Tomboly?tab=followers"><img src="https://img.shields.io/github/followers/G-Tomboly?style=for-the-badge&logo=github&label=FOLLOWERS&color=0891B2" alt="Seguidores" /></a>
 
   <p><b>CODING THE FUTURE. ONE ROBOT AT A TIME.</b></p>
-  <p><a href="#-mission-control">Mission Control</a> · <a href="#-tech-stack">Tech Stack</a> · <a href="#-project-lab">Projetos</a> · <a href="#-github-telemetry">Telemetry</a> · <a href="#-developer-arcade">Arcade</a></p>
+  <p><a href="#-mission-control">Mission Control</a> · <a href="#-tech-stack">Tech Stack</a> · <a href="#-project-lab">Projetos</a> · <a href="#-github-telemetry">Telemetry</a></p>
 </div>
 
 ## 🛰️ Mission Control
 
 Sou estudante e desenvolvedor de software, programador da **Sharks #9199 na FIRST Robotics Competition (FRC)** e mentor de programação e design do robô na **FIRST LEGO League (FLL)**. Gosto de transformar problemas reais em código, robôs e aplicações web.
-
-<table>
-<tr>
-<td width="55%" valign="top">
 
 **// Áreas de atuação**
 
@@ -29,12 +26,6 @@ Sou estudante e desenvolvedor de software, programador da **Sharks #9199 na FIRS
 - 🌐 Desenvolvimento web full-stack
 - 🧪 Testes, simulação e depuração
 
-</td>
-<td width="45%" valign="top">
-<img width="100%" src="assets/terminal.svg" alt="Terminal animado com áreas de atuação e mensagem Systems ready" />
-</td>
-</tr>
-</table>
 
 <details>
 <summary><b>🧑‍💻 Executar: whoami.py</b></summary>
@@ -155,51 +146,10 @@ Meu foco é entender o ciclo completo: entradas, lógica, comandos, subsistemas,
 
 </details>
 
-## 🎮 Developer Arcade
-
-**Desafio 01 — Debug the Robot**
-
-O robô deve seguir um alvo enquanto RB estiver pressionado e parar de segui-lo quando o botão for solto. Qual binding do WPILib é mais adequado para um comando contínuo?
-
-<details>
-<summary>🅰️ onTrue()</summary>
-
-Não é a melhor escolha sozinho. Ele agenda o comando na transição de falso para verdadeiro, mas não o cancela automaticamente ao soltar o botão.
-
-</details>
-<details>
-<summary>🅱️ whileTrue()</summary>
-
-✅ **Mission complete!** Agenda o comando quando o botão é pressionado e cancela se ainda estiver em execução ao soltar. Para seguimento contínuo, o comando deve permanecer em execução enquanto necessário.
-
-</details>
-<details>
-<summary>🅲️ onFalse()</summary>
-
-Não. Ele agenda um comando quando o botão é solto.
-
-</details>
-
-**Desafio 02 — Python Puzzle**
-
-```python
-robots = [9199, 2026, 42]
-print(robots[::-1][0])
-```
-
-<details>
-<summary>👾 Revelar resultado</summary>
-
-`42` — o slicing `[::-1]` inverte a lista, e `[0]` acessa o primeiro elemento da lista invertida.
-
-</details>
-
 ---
 
 <div align="center">
   <b>Next mission: construir soluções, compartilhar conhecimento e evoluir a cada projeto.</b>
   <br /><br />
   <a href="https://github.com/G-Tomboly"><img src="https://img.shields.io/badge/CONNECT-GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Perfil GitHub" /></a>
-  <br /><br />
-  <img width="100%" src="assets/footer.svg" alt="End of transmission — Sharks 9199" />
 </div>
